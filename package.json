@@ -1,0 +1,24 @@
+{
+  "name": "evolution-ping",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "email": "node checar-emails-diarios.js",
+    "converter": "node conversor-xml-para-json.js",
+    "bots": "node intalk-para-catarine.js",
+    "pessoal": "node catarine-para-intalk.js",
+    "verificarWhatsapp": "node whatsapp-teste-conexao.js",
+    "imagens": "node download-images-from-xml.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "axios": "^1.13.2",
+    "cheerio": "^1.1.0",
+    "dotenv": "^17.2.3",
+    "imap-simple": "^1.6.3",
+    "node-fetch": "^3.3.2",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.4",
+    "xml2js": "^0.6.2"
+  }
+}
